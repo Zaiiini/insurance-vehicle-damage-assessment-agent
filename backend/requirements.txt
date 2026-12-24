@@ -1,0 +1,19 @@
+# --- API ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+# --- Database (SQLite now; for Postgres also: pip install psycopg2-binary) ---
+sqlalchemy>=2.0
+# --- Vision / agent ---
+numpy
+opencv-python-headless
+ultralytics>=8.4.0      # YOLO26 needs a recent ultralytics release
+fast-alpr[onnx]         # licence plate reading
+paddlepaddle            # backend for PaddleOCR (CPU)
+paddleocr               # VIN reading
+# --- Reports ---
+reportlab>=4.0
+# --- Tests ---
+httpx
+pytest

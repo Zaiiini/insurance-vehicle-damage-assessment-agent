@@ -1,0 +1,32 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets / local config (keep the documented template)
+.env
+.env.*
+!.env.example
+
+# Runtime data and model weights (big, downloaded / regenerated)
+backend/data/
+backend/models/weights/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Browser test snapshots
+.playwright-mcp/
